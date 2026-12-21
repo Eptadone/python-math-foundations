@@ -5,6 +5,7 @@ A collection of Python scripts and simulations exploring probability, numerical 
 ## Contents
 - `collatz.py`: Exploration of the Collatz conjecture ($3n + 1$) and sequence metrics.
 - `dice_simulation.py`: Empirical probability distribution of two-dice rolls using dictionaries.
+- `numpy_random_walk.py`: Vectorized simulation of 10,000 1D random walks in NumPy verifying the $\sqrt{N}$ diffusion scaling law.
 - `projectile.py`: Object-Oriented Programming (OOP) model for projectile motion.
 - `stats_base.py`: Basic descriptive statistics (mean and standard deviation) in pure Python.
 - `test_numpy.py`: Monte Carlo estimation of $\pi$ using vectorized NumPy arrays.
